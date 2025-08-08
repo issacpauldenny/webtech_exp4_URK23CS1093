@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Payment Management</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        
+        body,
+        html {
+            width: 100%;
+            height: 100%;
+            overflow-x: hidden;
+        }
+        
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            z-index: 999;
+        }
+        
+        nav .logo {
+            display: flex;
+            align-items: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        nav .logo img {
+            width: 40px;
+            margin-right: 10px;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+        
+        nav ul li {
+            cursor: pointer;
+            padding: 8px 12px;
+        }
+        
+        nav ul li:hover {
+            background-color: #0077b6;
+            border-radius: 5px;
+        }
+        
+        section {
+            min-height: 100vh;
+            padding: 100px 60px 40px 60px;
+        }
+        
+        .hero {
+            background: url('https://imgs.search.brave.com/f9tjqZMKa3ydnBmQqA6sRotSIHzQ8W5MUDHW33pkzeo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/YnMuZHJlYW1zdGlt/ZS5jb20vYi9vbmxp/bmUtYmFua2luZy1w/YXltZW50LWNvbW11/bmljYXRpb24tbmV0/d29yay1kaWdpdGFs/LXRlY2hub2xvZ3kt/aW50ZXJuZXQtd2ly/ZWxlc3MtYXBwbGlj/YXRpb24tZGV2ZWxv/cG1lbnQtbW9iaWxl/LXNtYXJ0cGhvbmUt/YXBwcy0xMTUxNDUx/MjAuanBn') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+        
+        .hero .login-box {
+            background-color: rgba(255, 255, 255, 0.95);
+            width: 350px;
+            padding: 30px;
+            margin: 80px auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+        
+        .login-box h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #0077b6;
+        }
+        
+        .login-box input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+        
+        .login-box button {
+            width: 100%;
+            padding: 12px;
+            background-color: #0077b6;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        
+        .login-box button:hover {
+            background-color: #023e8a;
+        }
+        
+        .section-title {
+            font-size: 36px;
+            color: #0077b6;
+            margin-bottom: 20px;
+        }
+        
+        .section-content {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+        
+        .image-gallery {
+            margin-top: 30px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .image-gallery img {
+            width: 300px;
+            border-radius: 10px;
+            border: 3px solid #0077b6;
+        }
+        
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">
+            <img src="https://cdn-icons-png.flaticon.com/512/891/891419.png" alt="logo"> PayManage Pro
+        </div>
+        <ul>
+            <li><a href="#home" style="color:white;text-decoration:none;">Home</a></li>
+            <li><a href="#services" style="color:white;text-decoration:none;">Services</a></li>
+            <li><a href="#products" style="color:white;text-decoration:none;">Products</a></li>
+            <li><a href="#careers" style="color:white;text-decoration:none;">Careers</a></li>
+            <li><a href="#contact" style="color:white;text-decoration:none;">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="login-box">
+            <h2>Login</h2>
+            <input type="text" placeholder="Username" />
+            <input type="password" placeholder="Password" />
+            <button onclick="alert('Welcome to PayManage Pro!')">Submit</button>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-content">We offer secure and seamless online payment processing, invoicing tools, transaction tracking, and multi-currency support for individuals and businesses worldwide.</p>
+        <div class="image-gallery">
+            <img src="https://imgs.search.brave.com/eS5X-Rlxhpzo-utPS6O_PsV7O3W9hm38btNk-7KWZ0k/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTYz/MTQzODA0Ni9waG90/by9xci1jb2RlLWFz/LXBheW1lbnQtc2Vy/dmljZXMtYW5kLWds/b2JhbC1jb21tdW5p/Y2F0aW9uLXRyYW5z/Zm9ybWluZy1pbmR1/c3RyaWVzLWFuZC1j/dXN0b21lci5qcGc_/cz02MTJ4NjEyJnc9/MCZrPTIwJmM9LXQ0/VkJFVU8wNE1ibkNx/QUpVSFF5cEVTa1Ri/T0pqdGQ1aFBWdUdx/M2lqUT0"
+                alt="Service">
+            <img src="https://imgs.search.brave.com/v9ofwCy4c8ankMARJBkCDdFhssVZG70NIzsfXmardSo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvOTYz/NDU4NTY2L3Bob3Rv/L29ubGluZS1pbnRl/cm5ldC1zZWN1cmUt/cGF5bWVudC1hbmQt/bmV0d29yay1zYWZl/LWNvbW11bmljYXRp/b24tYW5kLWJhbmtp/bmctY29uY2VwdC1w/ZXJzb24tcGF5Lmpw/Zz9zPTYxMng2MTIm/dz0wJms9MjAmYz0z/VmZLTXNIUG1jVDFx/a25OcEFWNWx0eDJl/NnhXRzF6U0Y2R09j/bDY3cm1NPQ"
+                alt="Service">
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products">
+        <h2 class="section-title">Our Products</h2>
+        <p class="section-content">From digital wallets to payment gateways, our tools empower users to pay, receive, and manage money across platforms with maximum efficiency and security.</p>
+        <div class="image-gallery">
+            <img src="https://imgs.search.brave.com/w5npJNi2gbEsEn5REFK0onR4zEcuepz5pM4ItpLRKFk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cy4x/MjNyZi5jb20vNDUw/d20vcmF3aW50YW5w/aW4vcmF3aW50YW5w/aW4yNDEyL3Jhd2lu/dGFucGluMjQxMjAz/MDMwLzI0MDM5OTA2/Mi1kaWdpdGFsLW9u/bGluZS1wYXltZW50/LWNvbmNlcHQtYnVz/aW5lc3Mtd2l0aC1v/bmxpbmUtcGF5bWVu/dC1hbmQtc2hvcHBp/bmctb25saW5lLXBh/eW1lbnQtYmFua2lu/Zy5qcGc_dmVyPTY"
+                alt="Product">
+            <img src="https://imgs.search.brave.com/SL_7VIxnY6LM4XmhVBgZrrn0A8aK367JP7rh-U8Wgyo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/cGluZWxhYnMuY29t/L2luZGlhL2ltZy9i/bG9nL29ubGluZS1w/YXltZW50c19tb2Rl/LWJhbm5lci53ZWJw" alt="Product">
+        </div>
+    </section>
+
+    <!-- Careers Section -->
+    <section id="careers">
+        <h2 class="section-title">Careers</h2>
+        <p class="section-content">We're building the future of digital finance. Join us in engineering, security, design, or customer success. Work remotely or at our offices around the world.</p>
+        <div class="image-gallery">
+            <img src="https://imgs.search.brave.com/qS74zMWSNfBZsA7l7aca328ohjn_en1P2e9y_6w13UE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/c2hvcGlmeS5jb20v/cy9maWxlcy8xLzA4/NDAvODM3MC8zODMw/L2ZpbGVzLzE2MDM4/OTc5NTgtb24xLmpw/Zw" alt="Careers">
+            <img src="https://imgs.search.brave.com/Yw8JPLZqEqRIxq3GU4so43YuyybfgAcELLY3Qs7mwP4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvOTIz/MDc5ODQ4L3Bob3Rv/L29ubGluZS1zaG9w/cGluZy5qcGc_cz02/MTJ4NjEyJnc9MCZr/PTIwJmM9NzRjVzRM/RGxjV1JLbE1NczQ5/UktnMl8tOWxzQ2V0/UG5pNGZoS2pXN1Jo/UT0"
+                alt="Team">
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-content">📍 Address: PayManage HQ, New York, USA<br/> 📧 Email: support@paymanage.com<br/> ☎️ Phone: +1 (555) 123-4567
+        </p>
+        <div class="image-gallery">
+            <img src="https://imgs.search.brave.com/YwE37kJfTDRhd9Nsz7zUYBrVpJ6tJNECJLBKhGAqP5c/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9vbmxp/bmVwYXltZW50cGxh/dGZvcm0uY29tL2h1/YmZzL01lZ2ElMjBt/ZW51JTIwdmlzdWFs/cy9Tb2x1dGlvbnNI/ZWFkaW5nQ2FyZC5w/bmc" alt="Contact">
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2025 PayManage Pro. All rights reserved.
+    </footer>
+
+</body>
+
+</html>
